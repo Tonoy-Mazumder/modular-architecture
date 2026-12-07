@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 const Navbar = () => {
@@ -12,14 +11,27 @@ const Navbar = () => {
             to="/"
             className="px-4 py-2 rounded-lg text-gray-300 hover:bg-blue-600 hover:text-white transition"
           >
-            Add User
+            User list
+          </Link>
+          <Link
+            to="/create-user"
+            className="px-4 py-2 rounded-lg text-gray-300 hover:bg-blue-600 hover:text-white transition"
+          >
+            Create user
           </Link>
 
           <Link
-            to="/users"
+            to="/update-user"
             className="px-4 py-2 rounded-lg text-gray-300 hover:bg-blue-600 hover:text-white transition"
           >
-            User List
+            Update user
+          </Link>
+          <Link
+            to="/delete-user"
+            className="px-4 py-2 rounded-lg text-gray-300 hover:bg-blue-600 hover:text-white transition"
+          >
+            
+            Delete user
           </Link>
         </div>
       </div>
